@@ -1,0 +1,18 @@
+# Data files (download separately)
+data/*.csv
+!data/.gitkeep
+
+# Results (generated)
+results/*.png
+results/*.mat
+!results/.gitkeep
+
+# MATLAB/Octave
+*.asv
+*.m~
+*.mex*
+octave-workspace
+
+# OS
+.DS_Store
+Thumbs.db
